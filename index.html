@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Adwa 1896 · Station 6</title>
-<meta name="claude:search" content="Digitale Ausstellungsseite für einen Gallery Walk im Geschichtsunterricht zur Schlacht von Adwa 1896 zwischen Äthiopien und Italien. Besucher schalten zwischen der italienischen und der amharischen Fassung von Artikel 17 des Vertrags von Wuchale um, sehen eine Karte, eine Zeitleiste, Quellen und ein abgewogenes Urteil. Ein Vortragsmodus mit 3-Minuten-Uhr führt durch die vier Redephasen; Ein drehbarer Globus zeigt Italiens Weg von Rom und Äthiopiens Waffenweg; Gäste wiegen auf einer interaktiven Waage selbst Gründe ab und beantworten ein kurzes Quiz. Gestaltet wie eine äthiopische Handschrift mit schwarzer und roter Tinte.">
+<meta name="claude:search" content="Digitale Ausstellungsseite für einen Gallery Walk im Geschichtsunterricht zur Schlacht von Adwa 1896 zwischen Äthiopien und Italien. Besucher schalten zwischen der italienischen und der amharischen Fassung von Artikel 17 des Vertrags von Wuchale um, sehen eine Karte, eine Zeitleiste, Quellen und ein abgewogenes Urteil. Ein Vortragsmodus mit 7-Minuten-Uhr führt durch vier Redephasen; Ein drehbarer Globus zeigt Italiens Weg von Rom und Äthiopiens Waffenweg; In einer dreiminütigen Klassenrunde stimmt die Klasse ab, wiegt auf einer interaktiven Waage Gründe ab und löst ein kurzes Quiz. Gestaltet wie eine äthiopische Handschrift mit schwarzer und roter Tinte.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Ethiopic:wght@500;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -47,13 +47,13 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
   <div class="wrap">
     <nav aria-label="Redephasen">
       <a href="#karte" data-p="0">0:00 Karte</a>
-      <a href="#lage" data-p="1">0:30 Ausgangslage</a>
-      <a href="#quelle" data-p="2">1:15 Quelle</a>
-      <a href="#urteil" data-p="3">2:15 Urteil</a>
-      <a href="#vergleich">Gespräch</a>
-      <a href="#mitmachen">Mitmachen</a>
+      <a href="#lage" data-p="1">0:40 Ausgangslage</a>
+      <a href="#quelle" data-p="2">1:40 Quelle</a>
+      <a href="#urteil" data-p="3">2:50 Urteil</a>
+      <a href="#mitmachen" data-p="4">4:00 Klassenrunde</a>
+      <a href="#vergleich">Vergleich</a>
     </nav>
-    <span class="clock" id="clock" aria-live="off">3:00</span>
+    <span class="clock" id="clock" aria-live="off">7:00</span>
     <button id="talk">Vortrag starten</button>
   </div>
   <div class="bar"><i id="prog"></i></div>
@@ -148,7 +148,7 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 <section class="band dark" id="karte">
   <div class="wrap two">
     <div>
-      <p class="lab">0:00–0:30 · Ort und Problem</p>
+      <p class="lab">0:00–0:40 · Ort und Problem</p>
       <div class="fig mapfig"><svg id="map" viewBox="0 0 880 720" role="img" aria-label="Karte des Horns von Afrika mit Rotem Meer, Eritrea, Adwa, Addis Abeba und Dschibuti"></svg></div>
       <p class="lab" style="margin-top:8px">Schematische Karte, eigene Zeichnung nach Lage der Orte. Grenzen um 1896 vereinfacht.</p>
     </div>
@@ -176,7 +176,7 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 </style>
 <section class="band" id="lage">
   <div class="wrap">
-    <p class="lab">0:30–1:15 · Voraussetzung und Ziele</p>
+    <p class="lab">0:40–1:40 · Voraussetzung und Ziele</p>
     <h2>Wer entschied vorher? Ein Kaiser, viele Fürsten – und ein Kredit aus Rom</h2>
     <p style="max-width:70ch">Vor dem Eingriff entschied Kaiser <b>Menelik II.</b> über Äthiopien, aber nicht allein: Regionale Herrscher (Ras) wie Mengesha in Tigray oder Makonnen in Harar führten eigene Heere. Italien hatte Menelik 1889 mit Waffen, Munition und Geld auf den Thron geholfen. Genau deshalb glaubte man in Rom, ihn kontrollieren zu können.</p>
     <div class="grid3">
@@ -207,7 +207,7 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 </style>
 <section class="band" id="quelle" style="border-top:1px solid var(--rule)">
   <div class="wrap">
-    <p class="lab">1:15–2:15 · Mit Quellen argumentieren</p>
+    <p class="lab">1:40–2:50 · Mit Quellen argumentieren</p>
     <h2>Zwei Fassungen, zwei Länder: Was die Quellen zeigen</h2>
     <div class="src">
       <div class="card">
@@ -279,7 +279,7 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 </style>
 <section class="band" id="urteil">
   <div class="wrap">
-    <p class="lab">2:15–3:00 · Unser Urteil</p>
+    <p class="lab">2:50–4:00 · Unser Urteil</p>
     <h2>Zwei Erklärungen auf der Waage: Äthiopiens Stärke wiegt schwerer als Italiens Fehler</h2>
     <div class="two" style="margin-top:18px">
       <div class="fig scale"><svg id="scale" role="img" aria-label="Waage: Erklärung A, Äthiopiens Vorbereitung, wiegt schwerer als Erklärung B, Italiens Fehler"></svg></div>
@@ -329,23 +329,52 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .qq button.ok{background:#1d6b45;border-color:#1d6b45;color:#fff}.qq button.no{background:var(--red);border-color:var(--red);color:#fff}
 .qq .fb{margin:10px 0 0;min-height:1.6em}
 .score{font:600 18px Inter,sans-serif}
+.steps{display:grid;gap:28px;margin-top:24px}
+.step{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:clamp(18px,3vw,32px)}
+.step h3{font-size:clamp(21px,2.4vw,28px);line-height:1.25;max-width:42ch}
+.n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;margin-right:8px;font-size:14px}
+.vote{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.vote button{font-size:18px;min-height:56px;padding:0 22px}
+.vote span{display:inline-block;min-width:1.6em;margin-left:8px;padding:2px 8px;border-radius:20px;background:var(--ink);color:var(--bg)}
+.vote .solid{background:var(--red);border-color:var(--red);color:#fff}
+.reveal-box{margin:16px 0 0;font-size:20px;padding:16px 18px;border-left:4px solid var(--red);background:color-mix(in srgb,var(--red) 8%,var(--card));animation:pop .45s cubic-bezier(.3,1.6,.5,1)}
+.quiz{margin-top:14px}
 @media(max-width:860px){.play{grid-template-columns:1fr}}
 </style>
 <section class="band" id="mitmachen" style="border-top:1px solid var(--rule)">
   <div class="wrap">
-    <p class="lab">Für unsere Gäste · Mitmachen</p>
-    <h2>Jetzt urteilt ihr: Was hat Adwa entschieden?</h2>
-    <p style="max-width:70ch">Tippt die Gründe an, die euch überzeugen. Die Waage zeigt, wohin euer Urteil kippt – und schreibt euch eine These für den Laufzettel.</p>
-    <div class="play">
-      <div class="chips" id="chips"></div>
-      <div>
-        <div class="fig myscale"><svg id="myscale" role="img" aria-label="Eure Waage"></svg></div>
-        <p class="out" id="out" aria-live="polite"></p>
-        <button id="reset">Zurücksetzen</button>
+    <p class="lab">4:00–7:00 · Klassenrunde · Jetzt seid ihr dran</p>
+    <h2>Drei Minuten, drei Fragen an die Klasse</h2>
+    <div class="steps">
+      <div class="step" id="k1">
+        <p class="lab"><b class="n">1</b>4:00–5:00 · Abstimmung</p>
+        <h3>Ihr seid Menelik. Würdet ihr einen Vertrag unterschreiben, in dem steht: Ihr <i>könnt</i> Italien als Vermittler nutzen?</h3>
+        <div class="vote">
+          <button id="vYes">Ja, unterschreiben <span id="cYes">0</span></button>
+          <button id="vNo">Nein <span id="cNo">0</span></button>
+          <button id="vShow" class="solid">Auflösen</button>
+        </div>
+        <p class="reveal-box" id="vOut" hidden>Menelik hat auch unterschrieben. Aber im <b>italienischen</b> Text stand nicht „kann“, sondern <b>„willigt ein“ = muss</b>. Genau deshalb kam es zum Krieg.</p>
+      </div>
+      <div class="step" id="k2">
+        <p class="lab"><b class="n">2</b>5:00–6:00 · Ihr wiegt ab</p>
+        <h3>Ruft Gründe in die Klasse: Warum hat Äthiopien gewonnen? Wir legen sie auf die Waage.</h3>
+        <div class="play">
+          <div class="chips" id="chips"></div>
+          <div>
+            <div class="fig myscale"><svg id="myscale" role="img" aria-label="Waage der Klasse"></svg></div>
+            <p class="out" id="out" aria-live="polite"></p>
+            <button id="reset">Zurücksetzen</button>
+          </div>
+        </div>
+      </div>
+      <div class="step" id="k3">
+        <p class="lab"><b class="n">3</b>6:00–7:00 · Schnell-Quiz</p>
+        <h3>Wer weiß es? Antwort reinrufen, dann tippen wir.</h3>
+        <div class="quiz" id="quiz"></div>
+        <p class="score" id="score" aria-live="polite"></p>
       </div>
     </div>
-    <div class="quiz" id="quiz"></div>
-    <p class="score" id="score" aria-live="polite"></p>
   </div>
 </section>
 
@@ -498,19 +527,19 @@ qz.onclick=e=>{const b=e.target.closest('button[data-q]');if(!b)return;const i=+
  if(j===q[2])pts++;done++;document.getElementById('fb'+i).textContent=(j===q[2]?'':'Nicht ganz. ')+q[3];
  if(done===3)sc2.textContent=pts+' von 3 richtig'+(pts===3?' – ihr könnt Station 6 erklären.':' – fragt uns nach dem Rest!')};
 
-const ph=[0,30,75,135],ids=['karte','lage','quelle','urteil'],links=[...document.querySelectorAll('nav a[data-p]')];
+let cy=0,cn=0;document.getElementById('vYes').onclick=()=>{document.getElementById('cYes').textContent=++cy};document.getElementById('vNo').onclick=()=>{document.getElementById('cNo').textContent=++cn};
+document.getElementById('vShow').onclick=()=>{document.getElementById('vOut').hidden=false};
+const T=420,ph=[0,40,100,170,240,300,360],ids=['karte','lage','quelle','urteil','k1','k2','k3'],nav=[0,1,2,3,4,4,4],links=[...document.querySelectorAll('nav a[data-p]')];
 const btn=document.getElementById('talk'),clk=document.getElementById('clock'),pr=document.getElementById('prog');
 let t0=0,tm=null,cur=-1;
 const stop=()=>{clearInterval(tm);tm=null;btn.textContent='Vortrag starten'};
-const tick=()=>{const e=Math.min(180,(Date.now()-t0)/1000),r=Math.ceil(180-e);
- clk.textContent=Math.floor(r/60)+':'+String(r%60).padStart(2,'0');pr.style.width=(e/1.8)+'%';
+const tick=()=>{const e=Math.min(T,(Date.now()-t0)/1000),r=Math.ceil(T-e);
+ clk.textContent=Math.floor(r/60)+':'+String(r%60).padStart(2,'0');pr.style.width=(e/T*100)+'%';pr.style.background=e>=240?'#e0b24a':'#ff5a4f';
  let p=0;ph.forEach((v,i)=>{if(e>=v)p=i});
- if(p!==cur){cur=p;links.forEach((l,i)=>l.classList.toggle('on',i===p));document.getElementById(ids[p]).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
- if(e>=180){stop();clk.textContent='0:00';btn.textContent='Gespräch: 3:00'}};
+ if(p!==cur){cur=p;links.forEach((l,i)=>l.classList.toggle('on',i===nav[p]));document.getElementById(ids[p]).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:p>=4?'center':'start'})}
+ if(e>=T){stop();clk.textContent='0:00'}};
 btn.onclick=()=>{if(tm){stop();return}
- const g=btn.textContent.startsWith('Gespräch');t0=Date.now();cur=-1;btn.textContent='Stopp';
- if(g){links.forEach(l=>l.classList.remove('on'));document.getElementById('vergleich').scrollIntoView();cur=99;
-  tm=setInterval(()=>{const e=Math.min(180,(Date.now()-t0)/1000),r=Math.ceil(180-e);clk.textContent=Math.floor(r/60)+':'+String(r%60).padStart(2,'0');pr.style.width=(e/1.8)+'%';if(e>=180){stop();clk.textContent='3:00';pr.style.width='0'}},250);return}
+ t0=Date.now();cur=-1;btn.textContent='Stopp';
  tick();tm=setInterval(tick,250)};
 }
 </script>
